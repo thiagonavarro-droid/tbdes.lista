@@ -1,0 +1,17 @@
+❌ [EX01] FALHA: Arquivo ex01.sql (ou ex1.sql) não encontrado.
+✅ [EX02] View 'vw_pedidos_recentes' validada com 20 novos pedidos aleatórios. (+1.0)
+❌ [EX03] FALHA: Retorno incorreto na função fn_calcula_desconto. 
+✅ [EX04] Função 'fn_valida_preco' validada em 20 atualizações de preço. (+1.0)
+✅ [EX05] Trigger 'trg_protege_preco' validada (BEFORE UPDATE FOR EACH ROW). (+1.0)
+✅ [EX06] Função 'fn_audita_pedido' validada em 20 atualizações. (+1.0)
+✅ [EX07] Trigger 'trg_audita_status' validada em 20 eventos. (+1.0)
+❌ [EX08] FALHA: Arquivo ex08.sql (ou ex8.sql) não encontrado.
+❌ [EX09] FALHA: Arquivo ex9.sql não encontrado.
+❌ [EX10] FALHA: Arquivo ex10.sql (ou ex10.sql) não encontrado.
+Atualizando notas no painel...
+{'repository': 'thiagonavarro-droid/tbdes.lista', 'run': '49403361893'}
+Continuando sem aguardar a resposta do painel.
+Se não for atualizado em até 5 min, favor clicar no link abaixo
+https://script.google.com/macros/s/AKfycbyB8Qs1MMBEpEztl-VD_GDsTNvb6h7m1xywcAKEN1jAIGNaUsHusots9qE6csbUQiX-HA/exec?repository=thiagonavarro-droid/tbdes.lista&run=49403361893
+Nota total: 5.00
+{"task": "lista04", "scores": {"ex01": 0.0, "ex02": 1.0, "ex03": 0.0, "ex04": 1.0, "ex05": 1.0, "ex06": 1.0, "ex07": 1.0, "ex08": 0.0, "ex09": 0.0, "ex10": 0.0}}
