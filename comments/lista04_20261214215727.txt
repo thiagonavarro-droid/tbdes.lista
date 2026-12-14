@@ -1,0 +1,17 @@
+❌ [EX01] FALHA: Arquivo ex01.sql (ou ex1.sql) não encontrado.
+❌ [EX02] FALHA: Arquivo ex02.sql (ou ex2.sql) não encontrado.
+❌ [EX03] FALHA: Arquivo ex03.sql (ou ex3.sql) não encontrado.
+❌ [EX04] FALHA: Arquivo ex04.sql (ou ex4.sql) não encontrado.
+❌ [EX05] FALHA: Arquivo ex05.sql (ou ex5.sql) não encontrado.
+❌ [EX06] FALHA: Arquivo ex06.sql (ou ex6.sql) não encontrado.
+❌ [EX07] FALHA: Arquivo ex07.sql (ou ex7.sql) não encontrado.
+❌ [EX08] FALHA: Arquivo ex08.sql (ou ex8.sql) não encontrado.
+❌ [EX09] FALHA: Arquivo ex9.sql não encontrado.
+❌ [EX10] FALHA: Arquivo ex10.sql (ou ex10.sql) não encontrado.
+Atualizando notas no painel...
+{'repository': 'thiagonavarro-droid/tbdes.lista', 'run': '49402979514'}
+Continuando sem aguardar a resposta do painel.
+Se não for atualizado em até 5 min, favor clicar no link abaixo
+https://script.google.com/macros/s/AKfycbyB8Qs1MMBEpEztl-VD_GDsTNvb6h7m1xywcAKEN1jAIGNaUsHusots9qE6csbUQiX-HA/exec?repository=thiagonavarro-droid/tbdes.lista&run=49402979514
+Nota total: 0.00
+{"task": "lista04", "scores": {"ex01": 0.0, "ex02": 0.0, "ex03": 0.0, "ex04": 0.0, "ex05": 0.0, "ex06": 0.0, "ex07": 0.0, "ex08": 0.0, "ex09": 0.0, "ex10": 0.0}}
