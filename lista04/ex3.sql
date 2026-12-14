@@ -1,6 +1,6 @@
 CREATE FUNCTION fn_calcula_desconto(valor NUMERIC, taxa NUMERIC)
 RETURNS NUMERIC AS $$
 BEGIN
-    RETURN valor - (valor * taxa / 100);
+    RETURN valor * (1 - taxa);
 END;
 $$ LANGUAGE plpgsql;
